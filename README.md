@@ -87,8 +87,12 @@ az webapp config set --name <NOMBRE-UNICO-APP> --resource-group <GRUPO> \
    ```bash
    az group create --name rg-ordenamiento --location eastus
    az appservice plan create --name plan-ordenamiento \
-     --resource-group rg-ordenamiento --is-linux --sku F1
+     --resource-group rg-ordenamiento --is-linux --sku B1
    ```
+
+   > Nota: para desplegar un **contenedor Docker propio** en App Service (Linux)
+   > se requiere mínimo el plan **B1**. El plan gratuito `F1` **no** soporta
+   > contenedores personalizados. Azure for Students cubre B1 con tu crédito.
 
 3. Crea la Web App apuntando a tu imagen:
 
